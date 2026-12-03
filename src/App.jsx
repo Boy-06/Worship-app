@@ -50,9 +50,9 @@ export default function App() {
   };
 
   const [availability, setAvailability] = useState({
-    '14/11 敬拜': 'ok',
-    '21/11 敬拜': 'ok',
-    '28/11 敬拜': 'ok',
+    '12/12 敬拜': 'ok',
+    '19/12 敬拜': 'ok',
+    '26/12 敬拜': 'ok',
   });
 
   const [loading, setLoading] = useState(false);
